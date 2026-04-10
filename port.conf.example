@@ -1,0 +1,6 @@
+# backupsys Agent Port Configuration
+# This file configures the port for the backupsys agent HTTP server
+# Format: PORT="8080"
+# Default port is 8654 if this file doesn't exist or PORT is not specified
+
+PORT="8080"
